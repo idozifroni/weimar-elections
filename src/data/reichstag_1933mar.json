@@ -1,0 +1,107 @@
+{
+  "election": "Reichstag Election",
+  "date": "1933-03-05",
+  "label": "March 1933",
+  "total_seats": 647,
+  "eligible_voters": 44685764,
+  "total_votes_cast": 39655029,
+  "total_valid_votes": 39343331,
+  "turnout_percent": 88.74,
+  "source": "https://www.gonschior.de/weimar/Deutschland/RT8.html",
+  "source_secondary": "https://en.wikipedia.org/wiki/March_1933_German_federal_election",
+  "notes": "This election was held on March 5, 1933, five weeks after Hitler became Chancellor and six days after the Reichstag fire. The KPD's 81 seats were subsequently invalidated by emergency decree and its deputies arrested. Vote totals reflect combined tallies as grouped on gonschior.de.",
+  "parties": [
+    {
+      "id": "KPD",
+      "name": "Communist Party",
+      "name_de": "Kommunistische Partei Deutschlands",
+      "abbreviation": "KPD",
+      "votes": 4848058,
+      "vote_percent": 12.32,
+      "seats": 81,
+      "political_position": 0,
+      "data_status": "confirmed",
+      "notes": "KPD deputies were subsequently arrested and their 81 seats invalidated by emergency decree. Results shown here are the official election-night figures."
+    },
+    {
+      "id": "SPD",
+      "name": "Social Democratic Party",
+      "name_de": "Sozialdemokratische Partei Deutschlands",
+      "abbreviation": "SPD",
+      "votes": 7516243,
+      "vote_percent": 19.10,
+      "seats": 125,
+      "political_position": 1,
+      "data_status": "confirmed",
+      "notes": "Combined total includes the German State Party (Deutsche Staatspartei, 334,242 votes, 5 seats), which ran in alliance with the SPD."
+    },
+    {
+      "id": "Zentrum",
+      "name": "Centre Party",
+      "name_de": "Deutsche Zentrumspartei",
+      "abbreviation": "Zentrum",
+      "votes": 4424905,
+      "vote_percent": 11.25,
+      "seats": 73,
+      "political_position": 2,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "BVP",
+      "name": "Bavarian People's Party",
+      "name_de": "Bayerische Volkspartei",
+      "abbreviation": "BVP",
+      "votes": 1073552,
+      "vote_percent": 2.73,
+      "seats": 19,
+      "political_position": 3,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "Koalition1933",
+      "name": "Coalition List",
+      "name_de": "Koalitionsliste (DVP / CSVD / DBP / DHP)",
+      "abbreviation": "Coalition",
+      "votes": 978102,
+      "vote_percent": 2.49,
+      "seats": 8,
+      "political_position": 4,
+      "data_status": "confirmed",
+      "notes": "Combined list of German People's Party (DVP, 432,312 votes, 2 seats), Christian Social People's Service (CSVD, 383,999 votes, 4 seats), German Peasants' Party (DBP, 114,048 votes, 2 seats), and German-Hanoverian Party (DHP, 47,743 votes, 0 seats)."
+    },
+    {
+      "id": "WuerttBauern",
+      "name": "Württemberg Farmers and Wine Growers' League",
+      "name_de": "Württembergischer Bauern- und Weingärtnerbund",
+      "abbreviation": "WBW",
+      "votes": 83839,
+      "vote_percent": 0.21,
+      "seats": 1,
+      "political_position": 5,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "Kampffront",
+      "name": "Combat Front Black-White-Red",
+      "name_de": "Kampffront Schwarz-Weiß-Rot",
+      "abbreviation": "KSWRot",
+      "votes": 3136760,
+      "vote_percent": 7.97,
+      "seats": 52,
+      "political_position": 6,
+      "data_status": "confirmed",
+      "notes": "Electoral alliance of the German National People's Party (DNVP) and the Stahlhelm (Steel Helmet, a veterans' organization). Led by DNVP chairman Alfred Hugenberg."
+    },
+    {
+      "id": "NSDAP",
+      "name": "Nazi Party",
+      "name_de": "Nationalsozialistische Deutsche Arbeiterpartei",
+      "abbreviation": "NSDAP",
+      "votes": 17277180,
+      "vote_percent": 43.91,
+      "seats": 288,
+      "political_position": 7,
+      "data_status": "confirmed"
+    }
+  ]
+}

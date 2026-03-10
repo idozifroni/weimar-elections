@@ -1,0 +1,130 @@
+{
+  "election": "Reichstag Election",
+  "date": "1932-07-31",
+  "label": "July 1932",
+  "total_seats": 608,
+  "eligible_voters": 44211216,
+  "total_votes_cast": 37162081,
+  "total_valid_votes": 36882354,
+  "turnout_percent": 84.06,
+  "source": "https://www.gonschior.de/weimar/Deutschland/RT6.html",
+  "source_secondary": "https://en.wikipedia.org/wiki/July_1932_German_federal_election",
+  "notes": "Vote totals reflect combined tallies for each party alliance as grouped on gonschior.de. The DNVP combined list in this election absorbed the DVP (7 seats) and Deutsches Landvolk (1 seat), which were separate parties in 1930. The BVP combined list absorbed the Wirtschaftspartei (2 seats).",
+  "parties": [
+    {
+      "id": "KPD",
+      "name": "Communist Party",
+      "name_de": "Kommunistische Partei Deutschlands",
+      "abbreviation": "KPD",
+      "votes": 5369708,
+      "vote_percent": 14.56,
+      "seats": 89,
+      "political_position": 0,
+      "data_status": "confirmed",
+      "notes": "Combined total includes SAPD and other minor allied lists (86,072 votes combined, 0 seats)."
+    },
+    {
+      "id": "SPD",
+      "name": "Social Democratic Party",
+      "name_de": "Sozialdemokratische Partei Deutschlands",
+      "abbreviation": "SPD",
+      "votes": 7959712,
+      "vote_percent": 21.58,
+      "seats": 133,
+      "political_position": 1,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "DSP",
+      "name": "German State Party",
+      "name_de": "Deutsche Staatspartei",
+      "abbreviation": "DSP",
+      "votes": 373339,
+      "vote_percent": 1.01,
+      "seats": 4,
+      "political_position": 2,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "Zentrum",
+      "name": "Centre Party",
+      "name_de": "Deutsche Zentrumspartei",
+      "abbreviation": "Zentrum",
+      "votes": 4589430,
+      "vote_percent": 12.44,
+      "seats": 75,
+      "political_position": 3,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "BVP",
+      "name": "Bavarian People's Party",
+      "name_de": "Bayerische Volkspartei",
+      "abbreviation": "BVP",
+      "votes": 1350047,
+      "vote_percent": 3.66,
+      "seats": 24,
+      "political_position": 4,
+      "data_status": "confirmed",
+      "notes": "Combined total includes Wirtschaftspartei (146,876 votes, 2 seats) and minor splinter parties (10,487 votes, 0 seats)."
+    },
+    {
+      "id": "CSVD",
+      "name": "Christian Social People's Service",
+      "name_de": "Christlich-Sozialer Volksdienst",
+      "abbreviation": "CSVD",
+      "votes": 405368,
+      "vote_percent": 1.10,
+      "seats": 4,
+      "political_position": 5,
+      "data_status": "confirmed",
+      "notes": "Combined total includes Volksrechtpartei (40,825 votes, 1 seat)."
+    },
+    {
+      "id": "DBP",
+      "name": "German Peasants' Party",
+      "name_de": "Deutsche Bauernpartei",
+      "abbreviation": "DBP",
+      "votes": 137133,
+      "vote_percent": 0.37,
+      "seats": 2,
+      "political_position": 6,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "Landbund",
+      "name": "Rural League",
+      "name_de": "Landbund",
+      "abbreviation": "Landbund",
+      "votes": 96851,
+      "vote_percent": 0.26,
+      "seats": 2,
+      "political_position": 7,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "DNVP",
+      "name": "German National People's Party",
+      "name_de": "Deutschnationale Volkspartei",
+      "abbreviation": "DNVP",
+      "votes": 2713827,
+      "vote_percent": 7.36,
+      "seats": 45,
+      "political_position": 8,
+      "data_status": "confirmed",
+      "notes": "Combined total includes the DVP (436,002 votes, 7 seats) and Deutsches Landvolk (90,554 votes, 1 seat), which ran under the DNVP combined list. Both were separate parties in 1930."
+    },
+    {
+      "id": "NSDAP",
+      "name": "Nazi Party",
+      "name_de": "Nationalsozialistische Deutsche Arbeiterpartei",
+      "abbreviation": "NSDAP",
+      "votes": 13779017,
+      "vote_percent": 37.36,
+      "seats": 230,
+      "political_position": 9,
+      "data_status": "confirmed",
+      "notes": "Combined total includes minor allied lists (33,337 votes, 0 seats)."
+    }
+  ]
+}

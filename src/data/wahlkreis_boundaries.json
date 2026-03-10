@@ -1,0 +1,1665 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ostpreussen",
+      "properties": {
+        "id": "ostpreussen",
+        "name": "Ostpreußen",
+        "number": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              19.1,
+              54.1
+            ],
+            [
+              22.9,
+              54.0
+            ],
+            [
+              22.9,
+              55.1
+            ],
+            [
+              21.5,
+              55.3
+            ],
+            [
+              19.7,
+              55.2
+            ],
+            [
+              19.0,
+              54.8
+            ],
+            [
+              19.1,
+              54.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "berlin",
+      "properties": {
+        "id": "berlin",
+        "name": "Berlin",
+        "number": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.1,
+              52.38
+            ],
+            [
+              13.76,
+              52.38
+            ],
+            [
+              13.76,
+              52.68
+            ],
+            [
+              13.1,
+              52.68
+            ],
+            [
+              13.1,
+              52.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "potsdami",
+      "properties": {
+        "id": "potsdami",
+        "name": "Potsdam I",
+        "number": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.5,
+              51.9
+            ],
+            [
+              13.5,
+              51.9
+            ],
+            [
+              13.5,
+              52.38
+            ],
+            [
+              13.1,
+              52.38
+            ],
+            [
+              13.1,
+              52.68
+            ],
+            [
+              13.5,
+              52.68
+            ],
+            [
+              13.5,
+              53.3
+            ],
+            [
+              14.2,
+              53.3
+            ],
+            [
+              14.2,
+              53.0
+            ],
+            [
+              12.5,
+              52.8
+            ],
+            [
+              11.5,
+              52.8
+            ],
+            [
+              11.5,
+              51.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "potsdamii",
+      "properties": {
+        "id": "potsdamii",
+        "name": "Potsdam II",
+        "number": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.76,
+              52.38
+            ],
+            [
+              14.8,
+              52.0
+            ],
+            [
+              15.2,
+              52.5
+            ],
+            [
+              15.2,
+              53.3
+            ],
+            [
+              14.2,
+              53.3
+            ],
+            [
+              13.5,
+              53.3
+            ],
+            [
+              13.5,
+              52.68
+            ],
+            [
+              13.76,
+              52.68
+            ],
+            [
+              13.76,
+              52.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frankfurto",
+      "properties": {
+        "id": "frankfurto",
+        "name": "Frankfurt a.d. Oder",
+        "number": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.5,
+              51.7
+            ],
+            [
+              14.8,
+              51.5
+            ],
+            [
+              15.5,
+              51.8
+            ],
+            [
+              15.5,
+              52.5
+            ],
+            [
+              15.2,
+              52.5
+            ],
+            [
+              14.8,
+              52.0
+            ],
+            [
+              13.76,
+              52.38
+            ],
+            [
+              13.5,
+              52.38
+            ],
+            [
+              13.5,
+              51.9
+            ],
+            [
+              13.5,
+              51.7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pommern",
+      "properties": {
+        "id": "pommern",
+        "name": "Pommern",
+        "number": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.2,
+              53.3
+            ],
+            [
+              15.2,
+              53.3
+            ],
+            [
+              16.7,
+              53.3
+            ],
+            [
+              16.7,
+              53.9
+            ],
+            [
+              16.7,
+              54.2
+            ],
+            [
+              15.8,
+              54.2
+            ],
+            [
+              15.0,
+              54.15
+            ],
+            [
+              14.55,
+              54.05
+            ],
+            [
+              14.2,
+              54.0
+            ],
+            [
+              14.2,
+              53.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "breslau",
+      "properties": {
+        "id": "breslau",
+        "name": "Breslau",
+        "number": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.0,
+              50.8
+            ],
+            [
+              18.0,
+              50.7
+            ],
+            [
+              18.5,
+              51.1
+            ],
+            [
+              17.5,
+              51.8
+            ],
+            [
+              16.0,
+              51.7
+            ],
+            [
+              16.0,
+              50.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "liegnitz",
+      "properties": {
+        "id": "liegnitz",
+        "name": "Liegnitz",
+        "number": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.8,
+              50.6
+            ],
+            [
+              16.0,
+              50.5
+            ],
+            [
+              16.0,
+              50.8
+            ],
+            [
+              16.0,
+              51.7
+            ],
+            [
+              15.5,
+              52.0
+            ],
+            [
+              14.8,
+              52.0
+            ],
+            [
+              14.8,
+              51.5
+            ],
+            [
+              14.8,
+              50.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oppeln",
+      "properties": {
+        "id": "oppeln",
+        "name": "Oppeln",
+        "number": 9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.0,
+              49.8
+            ],
+            [
+              18.7,
+              50.3
+            ],
+            [
+              18.0,
+              50.7
+            ],
+            [
+              16.0,
+              50.8
+            ],
+            [
+              16.0,
+              50.35
+            ],
+            [
+              16.0,
+              49.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "magdeburg",
+      "properties": {
+        "id": "magdeburg",
+        "name": "Magdeburg",
+        "number": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8,
+              52.0
+            ],
+            [
+              12.5,
+              52.0
+            ],
+            [
+              12.5,
+              52.8
+            ],
+            [
+              11.5,
+              52.8
+            ],
+            [
+              10.8,
+              52.8
+            ],
+            [
+              10.8,
+              52.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "merseburg",
+      "properties": {
+        "id": "merseburg",
+        "name": "Merseburg",
+        "number": 11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8,
+              51.2
+            ],
+            [
+              12.5,
+              51.2
+            ],
+            [
+              12.5,
+              52.0
+            ],
+            [
+              10.8,
+              52.0
+            ],
+            [
+              10.8,
+              51.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thueringen",
+      "properties": {
+        "id": "thueringen",
+        "name": "Thüringen",
+        "number": 12
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.8,
+              50.2
+            ],
+            [
+              12.5,
+              50.2
+            ],
+            [
+              12.5,
+              51.2
+            ],
+            [
+              10.8,
+              51.2
+            ],
+            [
+              10.0,
+              51.2
+            ],
+            [
+              9.8,
+              51.2
+            ],
+            [
+              9.8,
+              50.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "schleswig_holstein",
+      "properties": {
+        "id": "schleswig_holstein",
+        "name": "Schleswig-Holstein",
+        "number": 13
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.0,
+              53.8
+            ],
+            [
+              8.5,
+              53.75
+            ],
+            [
+              9.2,
+              53.75
+            ],
+            [
+              9.75,
+              53.65
+            ],
+            [
+              10.35,
+              53.8
+            ],
+            [
+              10.8,
+              54.1
+            ],
+            [
+              10.55,
+              54.35
+            ],
+            [
+              10.4,
+              54.75
+            ],
+            [
+              10.0,
+              55.15
+            ],
+            [
+              9.4,
+              54.9
+            ],
+            [
+              8.85,
+              55.1
+            ],
+            [
+              8.55,
+              53.9
+            ],
+            [
+              8.0,
+              53.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "weser_ems",
+      "properties": {
+        "id": "weser_ems",
+        "name": "Weser-Ems",
+        "number": 14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.75,
+              52.45
+            ],
+            [
+              6.8,
+              52.0
+            ],
+            [
+              7.5,
+              52.0
+            ],
+            [
+              8.5,
+              52.0
+            ],
+            [
+              9.5,
+              52.0
+            ],
+            [
+              9.5,
+              52.5
+            ],
+            [
+              9.2,
+              53.1
+            ],
+            [
+              9.2,
+              53.75
+            ],
+            [
+              8.5,
+              53.75
+            ],
+            [
+              8.0,
+              53.8
+            ],
+            [
+              7.9,
+              53.55
+            ],
+            [
+              7.0,
+              53.0
+            ],
+            [
+              6.75,
+              52.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ost_hannover",
+      "properties": {
+        "id": "ost_hannover",
+        "name": "Ost-Hannover",
+        "number": 15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              52.0
+            ],
+            [
+              10.8,
+              52.0
+            ],
+            [
+              10.8,
+              52.8
+            ],
+            [
+              10.35,
+              53.5
+            ],
+            [
+              9.75,
+              53.65
+            ],
+            [
+              9.2,
+              53.75
+            ],
+            [
+              9.2,
+              53.1
+            ],
+            [
+              9.5,
+              52.5
+            ],
+            [
+              9.5,
+              52.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sued_hannover_braunschweig",
+      "properties": {
+        "id": "sued_hannover_braunschweig",
+        "name": "Süd-Hannover-Braunschweig",
+        "number": 16
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.0,
+              51.2
+            ],
+            [
+              11.5,
+              51.2
+            ],
+            [
+              11.5,
+              52.0
+            ],
+            [
+              10.8,
+              52.0
+            ],
+            [
+              9.5,
+              52.0
+            ],
+            [
+              9.0,
+              52.0
+            ],
+            [
+              9.0,
+              51.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "westfalen_nord",
+      "properties": {
+        "id": "westfalen_nord",
+        "name": "Westfalen-Nord",
+        "number": 17
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.8,
+              52.0
+            ],
+            [
+              9.0,
+              52.0
+            ],
+            [
+              9.0,
+              52.4
+            ],
+            [
+              7.0,
+              53.0
+            ],
+            [
+              6.75,
+              52.45
+            ],
+            [
+              6.8,
+              52.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "westfalen_sued",
+      "properties": {
+        "id": "westfalen_sued",
+        "name": "Westfalen-Süd",
+        "number": 18
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.0,
+              51.2
+            ],
+            [
+              9.0,
+              51.2
+            ],
+            [
+              9.0,
+              52.0
+            ],
+            [
+              6.8,
+              52.0
+            ],
+            [
+              6.8,
+              51.6
+            ],
+            [
+              7.0,
+              51.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hessennassau",
+      "properties": {
+        "id": "hessennassau",
+        "name": "Hessen-Nassau",
+        "number": 19
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.5,
+              50.2
+            ],
+            [
+              10.5,
+              50.2
+            ],
+            [
+              10.5,
+              51.2
+            ],
+            [
+              9.0,
+              51.2
+            ],
+            [
+              7.8,
+              51.3
+            ],
+            [
+              7.0,
+              51.2
+            ],
+            [
+              7.5,
+              50.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "koelnaachen",
+      "properties": {
+        "id": "koelnaachen",
+        "name": "Köln-Aachen",
+        "number": 20
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.0,
+              50.4
+            ],
+            [
+              7.3,
+              50.2
+            ],
+            [
+              7.8,
+              50.5
+            ],
+            [
+              7.5,
+              51.2
+            ],
+            [
+              7.0,
+              51.2
+            ],
+            [
+              6.0,
+              51.4
+            ],
+            [
+              6.0,
+              50.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "koblenztrier",
+      "properties": {
+        "id": "koblenztrier",
+        "name": "Koblenz-Trier",
+        "number": 21
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.0,
+              49.4
+            ],
+            [
+              7.8,
+              49.2
+            ],
+            [
+              8.0,
+              49.8
+            ],
+            [
+              7.8,
+              50.5
+            ],
+            [
+              7.3,
+              50.2
+            ],
+            [
+              6.0,
+              50.4
+            ],
+            [
+              6.0,
+              49.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "duesost",
+      "properties": {
+        "id": "duesost",
+        "name": "Düsseldorf-Ost",
+        "number": 22
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.0,
+              51.2
+            ],
+            [
+              7.8,
+              51.0
+            ],
+            [
+              8.5,
+              51.2
+            ],
+            [
+              9.0,
+              51.5
+            ],
+            [
+              9.0,
+              52.0
+            ],
+            [
+              6.8,
+              52.0
+            ],
+            [
+              6.8,
+              51.6
+            ],
+            [
+              7.0,
+              51.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dueswest",
+      "properties": {
+        "id": "dueswest",
+        "name": "Düsseldorf-West",
+        "number": 23
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.0,
+              51.0
+            ],
+            [
+              7.0,
+              51.0
+            ],
+            [
+              7.0,
+              51.2
+            ],
+            [
+              6.0,
+              51.4
+            ],
+            [
+              6.0,
+              51.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oberbayschwa",
+      "properties": {
+        "id": "oberbayschwa",
+        "name": "Oberbayern-Schwaben",
+        "number": 24
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.5,
+              47.3
+            ],
+            [
+              13.5,
+              47.3
+            ],
+            [
+              13.5,
+              48.5
+            ],
+            [
+              12.0,
+              48.5
+            ],
+            [
+              11.5,
+              49.0
+            ],
+            [
+              10.5,
+              49.0
+            ],
+            [
+              9.5,
+              48.5
+            ],
+            [
+              9.5,
+              47.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "niedbayobpfal",
+      "properties": {
+        "id": "niedbayobpfal",
+        "name": "Niederbayern-Oberpfalz",
+        "number": 25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.0,
+              48.5
+            ],
+            [
+              13.5,
+              48.5
+            ],
+            [
+              13.85,
+              48.6
+            ],
+            [
+              13.0,
+              50.0
+            ],
+            [
+              12.5,
+              50.2
+            ],
+            [
+              12.0,
+              50.0
+            ],
+            [
+              11.5,
+              49.0
+            ],
+            [
+              12.0,
+              48.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "franken",
+      "properties": {
+        "id": "franken",
+        "name": "Franken",
+        "number": 26
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.0,
+              49.0
+            ],
+            [
+              11.5,
+              49.0
+            ],
+            [
+              12.0,
+              50.0
+            ],
+            [
+              12.5,
+              50.2
+            ],
+            [
+              12.0,
+              50.4
+            ],
+            [
+              10.5,
+              50.5
+            ],
+            [
+              9.8,
+              50.2
+            ],
+            [
+              10.0,
+              49.5
+            ],
+            [
+              10.0,
+              49.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pfalz",
+      "properties": {
+        "id": "pfalz",
+        "name": "Pfalz",
+        "number": 27
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.2,
+              48.8
+            ],
+            [
+              8.5,
+              48.8
+            ],
+            [
+              8.5,
+              49.8
+            ],
+            [
+              7.5,
+              50.0
+            ],
+            [
+              7.0,
+              49.5
+            ],
+            [
+              7.2,
+              49.0
+            ],
+            [
+              7.2,
+              48.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dresdenbautzen",
+      "properties": {
+        "id": "dresdenbautzen",
+        "name": "Dresden-Bautzen",
+        "number": 28
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.5,
+              50.4
+            ],
+            [
+              15.0,
+              50.5
+            ],
+            [
+              15.0,
+              51.5
+            ],
+            [
+              14.8,
+              51.7
+            ],
+            [
+              13.5,
+              51.7
+            ],
+            [
+              13.0,
+              51.5
+            ],
+            [
+              13.5,
+              51.0
+            ],
+            [
+              13.5,
+              50.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leipzig",
+      "properties": {
+        "id": "leipzig",
+        "name": "Leipzig",
+        "number": 29
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.0,
+              51.0
+            ],
+            [
+              13.5,
+              51.0
+            ],
+            [
+              13.5,
+              51.7
+            ],
+            [
+              12.5,
+              51.7
+            ],
+            [
+              12.0,
+              51.5
+            ],
+            [
+              12.0,
+              51.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chemnitzzwickau",
+      "properties": {
+        "id": "chemnitzzwickau",
+        "name": "Chemnitz-Zwickau",
+        "number": 30
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.0,
+              50.2
+            ],
+            [
+              13.5,
+              50.2
+            ],
+            [
+              13.5,
+              50.4
+            ],
+            [
+              13.0,
+              51.0
+            ],
+            [
+              12.0,
+              51.0
+            ],
+            [
+              12.0,
+              50.5
+            ],
+            [
+              12.0,
+              50.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wuerttemberg",
+      "properties": {
+        "id": "wuerttemberg",
+        "name": "Württemberg",
+        "number": 31
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.5,
+              47.5
+            ],
+            [
+              10.3,
+              47.5
+            ],
+            [
+              10.3,
+              48.8
+            ],
+            [
+              9.5,
+              49.0
+            ],
+            [
+              9.5,
+              48.5
+            ],
+            [
+              8.5,
+              48.5
+            ],
+            [
+              8.5,
+              47.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "baden",
+      "properties": {
+        "id": "baden",
+        "name": "Baden",
+        "number": 32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.6,
+              47.5
+            ],
+            [
+              8.5,
+              47.5
+            ],
+            [
+              8.5,
+              48.5
+            ],
+            [
+              8.0,
+              49.8
+            ],
+            [
+              7.6,
+              50.0
+            ],
+            [
+              7.3,
+              50.2
+            ],
+            [
+              7.2,
+              49.0
+            ],
+            [
+              7.2,
+              48.8
+            ],
+            [
+              7.6,
+              47.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hessendarmstadt",
+      "properties": {
+        "id": "hessendarmstadt",
+        "name": "Hessen-Darmstadt",
+        "number": 33
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.8,
+              49.2
+            ],
+            [
+              10.0,
+              49.0
+            ],
+            [
+              10.0,
+              50.2
+            ],
+            [
+              9.8,
+              50.2
+            ],
+            [
+              9.5,
+              50.5
+            ],
+            [
+              8.0,
+              50.5
+            ],
+            [
+              7.8,
+              50.2
+            ],
+            [
+              8.0,
+              49.8
+            ],
+            [
+              7.8,
+              49.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hamburg",
+      "properties": {
+        "id": "hamburg",
+        "name": "Hamburg",
+        "number": 34
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              9.75,
+              53.45
+            ],
+            [
+              10.3,
+              53.45
+            ],
+            [
+              10.35,
+              53.8
+            ],
+            [
+              9.75,
+              53.65
+            ],
+            [
+              9.2,
+              53.75
+            ],
+            [
+              9.2,
+              53.45
+            ],
+            [
+              9.75,
+              53.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mecklenburg",
+      "properties": {
+        "id": "mecklenburg",
+        "name": "Mecklenburg",
+        "number": 35
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.8,
+              53.3
+            ],
+            [
+              14.2,
+              53.3
+            ],
+            [
+              14.2,
+              54.0
+            ],
+            [
+              13.9,
+              54.2
+            ],
+            [
+              12.9,
+              54.5
+            ],
+            [
+              11.85,
+              54.35
+            ],
+            [
+              11.15,
+              54.2
+            ],
+            [
+              10.8,
+              54.1
+            ],
+            [
+              10.35,
+              53.8
+            ],
+            [
+              10.35,
+              53.45
+            ],
+            [
+              10.8,
+              53.3
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

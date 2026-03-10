@@ -1,0 +1,133 @@
+{
+  "election": "Reichstag Election",
+  "date": "1932-11-06",
+  "label": "November 1932",
+  "total_seats": 584,
+  "eligible_voters": 44374085,
+  "total_votes_cast": 35758259,
+  "total_valid_votes": 35470788,
+  "turnout_percent": 80.58,
+  "source": "https://www.gonschior.de/weimar/Deutschland/RT7.html",
+  "source_secondary": "https://en.wikipedia.org/wiki/November_1932_German_federal_election",
+  "notes": "Vote totals reflect combined tallies for each party alliance as grouped on gonschior.de.",
+  "parties": [
+    {
+      "id": "KPD",
+      "name": "Communist Party",
+      "name_de": "Kommunistische Partei Deutschlands",
+      "abbreviation": "KPD",
+      "votes": 5980614,
+      "vote_percent": 16.86,
+      "seats": 100,
+      "political_position": 0,
+      "data_status": "confirmed",
+      "notes": "Combined total includes minor allied lists (375 votes, 0 seats)."
+    },
+    {
+      "id": "SPD",
+      "name": "Social Democratic Party",
+      "name_de": "Sozialdemokratische Partei Deutschlands",
+      "abbreviation": "SPD",
+      "votes": 7251690,
+      "vote_percent": 20.44,
+      "seats": 121,
+      "political_position": 1,
+      "data_status": "confirmed",
+      "notes": "Combined total includes Radikale Demokratische Partei (3,789 votes, 0 seats)."
+    },
+    {
+      "id": "DSP",
+      "name": "German State Party",
+      "name_de": "Deutsche Staatspartei",
+      "abbreviation": "DSP",
+      "votes": 338609,
+      "vote_percent": 0.95,
+      "seats": 2,
+      "political_position": 2,
+      "data_status": "confirmed",
+      "notes": "Combined total includes National Freedom Party and German Reform Party sub-lists."
+    },
+    {
+      "id": "Zentrum",
+      "name": "Centre Party",
+      "name_de": "Deutsche Zentrumspartei",
+      "abbreviation": "Zentrum",
+      "votes": 4230545,
+      "vote_percent": 11.93,
+      "seats": 70,
+      "political_position": 3,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "BVP",
+      "name": "Bavarian People's Party",
+      "name_de": "Bayerische Volkspartei",
+      "abbreviation": "BVP",
+      "votes": 1206247,
+      "vote_percent": 3.40,
+      "seats": 21,
+      "political_position": 4,
+      "data_status": "confirmed",
+      "notes": "Combined total includes Reichspartei des deutschen Mittelstandes (110,309 votes, 1 seat) and minor sub-lists."
+    },
+    {
+      "id": "CSVD",
+      "name": "Christian Social People's Service",
+      "name_de": "Christlich-Sozialer Volksdienst",
+      "abbreviation": "CSVD",
+      "votes": 523392,
+      "vote_percent": 1.48,
+      "seats": 6,
+      "political_position": 5,
+      "data_status": "confirmed",
+      "notes": "Combined total includes Deutsch-Hannoversche Partei (63,966 votes, 1 seat) and Volksrechtpartei (46,202 votes, 0 seats)."
+    },
+    {
+      "id": "DBP",
+      "name": "German Peasants' Party",
+      "name_de": "Deutsche Bauernpartei",
+      "abbreviation": "DBP",
+      "votes": 195408,
+      "vote_percent": 0.55,
+      "seats": 3,
+      "political_position": 6,
+      "data_status": "confirmed",
+      "notes": "Combined total includes Deutsches Landvolk sub-list (46,382 votes, 0 seats)."
+    },
+    {
+      "id": "WuerttBauern",
+      "name": "Württemberg Farmers and Wine Growers' League",
+      "name_de": "Württembergischer Bauern- und Weingärtnerbund",
+      "abbreviation": "WBW",
+      "votes": 105220,
+      "vote_percent": 0.30,
+      "seats": 2,
+      "political_position": 7,
+      "data_status": "confirmed"
+    },
+    {
+      "id": "DNVP",
+      "name": "German National People's Party",
+      "name_de": "Deutschnationale Volkspartei",
+      "abbreviation": "DNVP",
+      "votes": 3792563,
+      "vote_percent": 10.69,
+      "seats": 63,
+      "political_position": 8,
+      "data_status": "confirmed",
+      "notes": "Combined total includes German People's Party (DVP, 660,889 votes, 11 seats), Thuringia Landbund (60,062 votes, 1 seat), and other minor sub-lists."
+    },
+    {
+      "id": "NSDAP",
+      "name": "Nazi Party",
+      "name_de": "Nationalsozialistische Deutsche Arbeiterpartei",
+      "abbreviation": "NSDAP",
+      "votes": 11737395,
+      "vote_percent": 33.09,
+      "seats": 196,
+      "political_position": 9,
+      "data_status": "confirmed",
+      "notes": "Combined total includes minor allied lists (374 votes, 0 seats)."
+    }
+  ]
+}
